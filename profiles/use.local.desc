@@ -916,7 +916,6 @@ app-misc/ebusd:contrib - Compile and install additional user contribued plugins.
 app-misc/ebusd:knx - Enable support for connecting to KNX.
 app-misc/ebusd:mqtt - Enable support for connecting to MQTT.
 app-misc/fastfetch:chafa - Enables text/graphics renderer with media-gfx/chafa
-app-misc/fastfetch:ddcutil - Use app-misc/ddcutil to query monitor settings
 app-misc/fastfetch:drm - Enables support for X.org's x11-libs/libdrm
 app-misc/fastfetch:efl - Enables Enlightenment support using dev-libs/efl
 app-misc/fastfetch:elf - Use libelf to extract strings from binaries
@@ -5864,7 +5863,6 @@ net-dns/knot:xdp - Enable eXpress Data Path
 net-dns/knot-resolver:dnstap - Build dnstap binary logging module
 net-dns/knot-resolver:kresc - Build (experimental) command-line client
 net-dns/knot-resolver:legacy - Install legacy files only and run kresd directly as in 5.x
-net-dns/knot-resolver:manager - Manager is a user-friendly interface and a component handling rolling restarts, config update logic and more
 net-dns/knot-resolver:nghttp2 - DNS-over-HTTPS support
 net-dns/knot-resolver:quic - DNS-over-QUIC support
 net-dns/knot-resolver:xdp - Enable eXpress Data Path
@@ -6053,6 +6051,7 @@ net-im/dino:omemo - Enable OMEMO encryption plugin
 net-im/dino:rtp - Enable Audio/Video calls over XMPP using RTP
 net-im/ejabberd:captcha - Support for CAPTCHA Forms (XEP-158) on registration
 net-im/ejabberd:full-xml - Use XML features in XMPP stream (ex: CDATA), requires XML compliant clients
+net-im/ejabberd:lua - Enable Lua support via dev-erlang/luerl, used to import data from Prosody
 net-im/ejabberd:mssql - Enable Microsoft SQL Server support (via ODBC) for data storage
 net-im/ejabberd:mysql - Enable MySQL support for data storage
 net-im/ejabberd:odbc - Enable ODBC support to access data storage
@@ -6299,6 +6298,7 @@ net-libs/nodejs:corepack - Enable the experimental corepack package management t
 net-libs/nodejs:inspector - Enable V8 inspector
 net-libs/nodejs:npm - Enable NPM package manager
 net-libs/nodejs:pax-kernel - Enable building under a PaX enabled kernel
+net-libs/nodejs:quic - Enable support for QUIC (RFC 9000); a UDP-based protocol intended to replace TCP
 net-libs/nodejs:snapshot - Enable snapshot creation for faster startup
 net-libs/nodejs:system-icu - Use system dev-libs/icu instead of the bundled version
 net-libs/nodejs:system-ssl - Use system OpenSSL instead of the bundled one
