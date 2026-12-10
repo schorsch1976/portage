@@ -1040,7 +1040,6 @@ app-misc/screen:utempter - Enable support for sys-libs/libutempter
 app-misc/sphinx:id64 - use 64-bit document and word IDs
 app-misc/sphinx:mariadb - Add mariadb database support
 app-misc/sphinx:stemmer - Enable language stemming support
-app-misc/task:sync - Enable "task sync" support
 app-misc/tinysparql:localsearch - Install the app-misc/localsearch package for actual data mining support for tinysparql
 app-misc/tinysparql:stemmer - Add word stemming via dev-libs/snowball-stemmer.
 app-misc/tmux:sixel - Enable sixel support
@@ -9326,6 +9325,9 @@ xfce-base/xfce4-meta:mpd - Install the media-sound/xfmpc MPD client.
 xfce-base/xfce4-meta:remote-fs - Install the x11-misc/gigolo frontend to manage remote filesystem connections.
 xfce-base/xfce4-meta:search - Install the dev-util/catfish search tool frontend.
 xfce-base/xfce4-panel:dbusmenu - Enable dev-libs/libdbusmenu integration (in status notifier plugin)
+xfce-base/xfce4-polkit:kde - Use kde-plasma/polkit-kde-agent agent (default: gnome-extra/polkit-gnome)
+xfce-base/xfce4-polkit:lxde - Use lxde-base/lxsession polkit agent (default: gnome-extra/polkit-gnome)
+xfce-base/xfce4-polkit:lxqt - Use lxqt-base/lxqt-policykit agent (default: gnome-extra/polkit-gnome)
 xfce-base/xfce4-power-manager:panel-plugin - Build the power management plugin for the XFCE panel
 xfce-base/xfce4-settings:libcanberra - Enable sound event support using media-libs/libcanberra
 xfce-base/xfce4-settings:xklavier - Enable keyboard layout selection support using x11-libs/libxklavier
