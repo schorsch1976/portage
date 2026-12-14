@@ -36,6 +36,12 @@
 
 #--- END OF EXAMPLES ---
 
+# Michał Górny <mgorny@gentoo.org> (2026-12-13)
+# Breaks builds using dev-python/scikit-build-core and cython-cmake.
+# Need to investigate.  May be related to how we install
+# dev-python/cython-cmake.
+=dev-python/scikit-build-1.0.0
+
 # Michał Górny <mgorny@gentoo.org> (2026-12-10)
 # Mask dev-python/orjson and its reverse dependencies due to severe RCE
 # combined with extremely unprofessional upstream (lack of) response.
@@ -226,11 +232,6 @@ www-apps/drupal:11.2.14
 # many fixes to backport and some aren't fixed at all yet (bug #983080,
 # and tagged onto bug #981565 too).
 ~net-print/libcupsfilters-2.2.1
-
-# Sam James <sam@gentoo.org> (2026-09-08)
-# Changes ctest(1) behaviour to exit non-zero if no tests, which
-# may break many ebuilds. Needs some assessment.
->=dev-build/cmake-4.4.0
 
 # David Seifert <soap@gentoo.org> (2026-09-07)
 # Unmaintained, lots of FetchContent_* hacks.
@@ -588,7 +589,7 @@ media-plugins/kodi-game-libretro-dosbox
 # If you still use one of these old toolchain packages, please upgrade (and
 # switch the compiler / the binutils) ASAP. If you need them for a specific
 # (isolated) use case, feel free to unmask them on your system.
-<sys-libs/glibc-2.41-r10
+<sys-libs/glibc-2.43-r7
 <sys-libs/binutils-libs-2.44
 <sys-devel/binutils-2.44
 <sys-devel/binutils-hppa64-2.44
