@@ -36,6 +36,11 @@
 
 #--- END OF EXAMPLES ---
 
+# Michał Górny <mgorny@gentoo.org> (2026-12-14)
+# Fails tests.  Last release in 2024.  No revdeps.
+# Removal on 2027-01-13.  Bug #978339.
+dev-python/seaborn
+
 # Michał Górny <mgorny@gentoo.org> (2026-12-13)
 # Breaks builds using dev-python/scikit-build-core and cython-cmake.
 # Need to investigate.  May be related to how we install
@@ -124,7 +129,6 @@ dev-java/bcmail
 # Removal on 2026-12-16.
 sec-keys/openpgp-keys-sjaranowski
 sec-keys/apache-tomcat-jakartaee-migration
-sec-keys/apache-creadur
 
 # Jonas Stein <jstein@gentoo.org> (2026-11-14)
 # Removal on 2026-12-14.  Bug #986570.
@@ -246,10 +250,6 @@ sci-physics/espresso
 # This version was pulled from upstream. The reason for this is
 # unclear. But masked just as a precaution. Bug #980367.
 =sys-boot/shim-16.1_p8
-
-# Andreas Sturmlechner <asturm@gentoo.org> (2026-07-07)
-# dev-embedded/ponyprog destabilisation mask, bug #978907
-=dev-embedded/ponyprog-3.1.4_p20250501-r0
 
 # Eray Aslan <eras@gentoo.org> (2026-07-06)
 # Introduces backwards breaking change. Mask until downstreams adjust

@@ -24,7 +24,7 @@ LICENSE="MIT"
 # (Apache-2.0), whatlang-rs (MIT) and whatwg tables (BSD-3)
 LICENSE+=" Apache-2.0 BSD"
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="~amd64 ~arm64"
 
 BDEPEND="
 	test? (
@@ -39,6 +39,7 @@ BDEPEND="
 		dev-python/jinja2[${PYTHON_USEDEP}]
 		dev-python/markdown-it-py[${PYTHON_USEDEP}]
 		dev-python/soupsieve[${PYTHON_USEDEP}]
+		dev-python/tenacity[${PYTHON_USEDEP}]
 		dev-python/tinycss2[${PYTHON_USEDEP}]
 	)
 "
