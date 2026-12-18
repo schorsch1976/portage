@@ -12,7 +12,7 @@ S="${WORKDIR}/pi-hole-${PV}"
 
 LICENSE="EUPL-1.2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="~amd64 ~arm64 ~x86"
 IUSE="cron"
 
 DEPEND="acct-group/pihole
@@ -112,6 +112,8 @@ pkg_postinst() {
 		&& chown pihole:pihole "${T}/versions" \
 		&& mv "${T}/versions" "${EROOT}/var/lib/pihole/" \
 		|| ewarn "Failed to update versions file"
+
 	readme.gentoo_print_elog
+
 	optfeature "hardware check (used for debugging)" sys-apps/lshw
 }
