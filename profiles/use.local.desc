@@ -3941,7 +3941,6 @@ mail-client/alpine:chappa - enhance Alpine by applying Eduardo Chappa's patches
 mail-client/alpine:onlyalpine - installs only the alpine binary, so it does not collied with pico and/or pine
 mail-client/alpine:passfile - Adds support for caching passwords into a file between sessions
 mail-client/alpine:smime - Enable support for S/MIME
-mail-client/balsa:rubrica - Adds support for rubrica addressbook
 mail-client/balsa:systray - Enable System Tray Icon support
 mail-client/balsa:webdav - Add WebDAV support for CardDAV address book
 mail-client/claws-mail:archive - Enable archiving plugin
@@ -4724,6 +4723,9 @@ media-libs/svt-av1:tools - Build SvtAv1EncApp
 media-libs/tiff:libdeflate - Faster Deflate support with app-arch/libdeflate
 media-libs/tremor:low-accuracy - enable 32bit only multiply operations
 media-libs/urt:tools - Install tools
+media-libs/vgmstream:audacious - Build plugin for media-sound/audacious
+media-libs/vgmstream:mpg123 - Enable support for MPEG and related formats (e.g. .ahx, .msf, .xvag, .scd ...) via media-sound/mpg123
+media-libs/vgmstream:player - Build vgmstream123, needs media-libs/libao
 media-libs/vips:archive - Enable support for compressed files using app-arch/libarchive
 media-libs/vips:deprecated - Enable deprecated components
 media-libs/vips:fits - Enable support for the Flexible Image Transport System data format using sci-libs/cfitsio
@@ -4978,6 +4980,7 @@ media-sound/mpd:mpg123 - Enable support for mp3 decoding over media-sound/mpg123
 media-sound/mpd:nfs - Enable support for the Network File System
 media-sound/mpd:openmpt - OpenMPT decoder plugin
 media-sound/mpd:pipewire - Enable support for PipeWire audio backend
+media-sound/mpd:psgplay - Enable support for Atari SNDH with media-libs/psgplay
 media-sound/mpd:qobuz - Build plugin to access qobuz
 media-sound/mpd:recorder - Enables output plugin for recording radio streams
 media-sound/mpd:shout - Enable ShoutCast/IceCast plugin using media-libs/libshout
@@ -4987,6 +4990,7 @@ media-sound/mpd:sndio - Enable support for the media-sound/sndio backend
 media-sound/mpd:systemd - Enable support for systemd socket activation
 media-sound/mpd:tremor - Enable support for media-libs/tremor, a fixed-point version of the Ogg Vorbis decoder
 media-sound/mpd:twolame - Enable MP2 encoding via media-sound/twolame
+media-sound/mpd:vgmstream - Enable support for various streamed formats used in video games, needs media-libs/vgmstream
 media-sound/mpd:wav - Support WAV encoding
 media-sound/mpd:webdav - Enable using music from a WebDAV share
 media-sound/mpd:wildmidi - Enable MIDI support via media-sound/wildmidi
@@ -6937,12 +6941,11 @@ net-p2p/ktorrent:ipfilter - Filter IP addresses through a blocklist
 net-p2p/ktorrent:logviewer - Displays the logging output
 net-p2p/ktorrent:magnetgenerator - Generates magnet URI's
 net-p2p/ktorrent:mediaplayer - Enable dev-qt/qtmultimedia based media player
-net-p2p/ktorrent:rss - Syndication plugin for KTorrent, supporting RSS and Atom feeds
 net-p2p/ktorrent:scanfolder - Scan folders for torrent files and load them
 net-p2p/ktorrent:shutdown - Shutdown when done
 net-p2p/ktorrent:stats - Shows statistics about torrents in several graphs
 net-p2p/ktorrent:upnp - Forward ports using UPnP
-net-p2p/ktorrent:webengine - Embedded search for torrents using dev-qt/qtwebengine
+net-p2p/ktorrent:webengine - RSS and Atom feeds, embedded search for torrents using dev-qt/qtwebengine
 net-p2p/ktorrent:zeroconf - Discover peers on the local network using the Zeroconf protocol
 net-p2p/mldonkey:bittorrent - enable bittorrent support
 net-p2p/mldonkey:fasttrack - enable fasttrack support
@@ -9091,6 +9094,7 @@ x11-libs/libxcb:xkb - Enable the XCB keyboard extension
 x11-libs/libxkbcommon:tools - Build the xkbcli tools
 x11-libs/libxkbcommon:wayland - Build the Wayland utilities
 x11-libs/motif:xcursor - Add support for cursors (x11-libs/libXcursor)
+x11-libs/motif:xrandr - Add support for monitor information (x11-libs/libXrandr)
 x11-libs/motif:xrender - Add support for transparency (x11-libs/libXrender)
 x11-libs/pango:X - Build and install the legacy pangoxft library
 x11-libs/pango:examples - Install source code examples

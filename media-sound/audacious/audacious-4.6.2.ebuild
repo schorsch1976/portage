@@ -3,7 +3,7 @@
 
 EAPI=8
 
-inherit meson xdg
+inherit meson optfeature xdg
 
 DESCRIPTION="Lightweight and versatile audio player"
 HOMEPAGE="https://audacious-media-player.org/"
@@ -11,7 +11,7 @@ SRC_URI="https://distfiles.audacious-media-player.org/${P}.tar.bz2"
 
 LICENSE="BSD-2"
 SLOT="0"
-KEYWORDS="amd64 ~arm64 ~ppc ~ppc64 ~riscv x86"
+KEYWORDS="amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv x86"
 IUSE="gtk qt6 test"
 REQUIRED_USE="test? ( qt6 )"
 RESTRICT="!test? ( test )"
@@ -76,4 +76,10 @@ src_compile() {
 
 src_test() {
 	BUILD_DIR="${WORKDIR}"/${P}-libaudcore_tests-build meson_src_test
+}
+
+pkg_postinst() {
+	xdg_pkg_postinst
+	optfeature_header "Install optional standalone plugins:"
+	optfeature "various streamed formats used in video games" "media-libs/vgmstream[audacious]"
 }

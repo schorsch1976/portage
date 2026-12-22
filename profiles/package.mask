@@ -73,7 +73,6 @@ dev-python/seaborn
 # JSON library (or the built-in Python json module).
 # Removal on 2027-01-09.  Bug #988247.
 app-misc/gramps
-app-misc/koleo-cli
 dev-python/orjson
 <sys-process/glances-4.3.1-r1
 
@@ -114,10 +113,6 @@ dev-erlang/lager
 # only for this package. The haskell dependency has been painful
 # to maintain. Removal on 2026-12-30. Bug #939044.
 sci-biology/abyss
-
-# Andreas Sturmlechner <asturm@gentoo.org> (2026-11-29)
-# Masked for expected breakage in slow moving revdeps. Bug #978731
-=dev-libs/libical-4*
 
 # Michael Orlitzky <mjo@gentoo.org> (2026-11-29)
 # GAP packages that pull in sci-mathematics/polymake, which has been
