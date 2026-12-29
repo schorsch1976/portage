@@ -5479,6 +5479,7 @@ media-video/qmplay2:libass - Build with SSA/ASS subtitles rendering support
 media-video/qmplay2:libopenmpt - Build with OpenMPT support
 media-video/qmplay2:notifications - Build additional notifications module
 media-video/qmplay2:pipewire - Build with PipeWire support
+media-video/qmplay2:rubberband - Build with Rubber Band for audio time-stretching and pitch-scaling via media-libs/rubberband
 media-video/qmplay2:videofilters - Build with VideoFilters module
 media-video/qmplay2:visualizations - Build with Visualizations module
 media-video/rav1e:capi - Build the C-API library and header file
@@ -6260,6 +6261,8 @@ net-libs/libproxy:duktape - Use dev-lang/duktape for PAC parsing
 net-libs/libproxy:gnome - Enable support for reading proxy settings from GNOME
 net-libs/libqmi:mbim - Support QMI over Mobile Broadband Interface Model (MBIM)
 net-libs/libqmi:qrtr - Support QMI over IPC Router bus (QRTR)
+net-libs/librecast:lcrq - Enable network coding with dev-libs/lcrq
+net-libs/librecast:sodium - Enable encryption with dev-libs/libsodium
 net-libs/librist:tools - Build and install command line utilities
 net-libs/libsoup:gssapi - Enable GSSAPI support
 net-libs/libsoup:samba - Use net-fs/samba for NTLM Single Sign-On
