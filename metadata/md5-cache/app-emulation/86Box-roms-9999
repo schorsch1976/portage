@@ -1,0 +1,13 @@
+BDEPEND=>=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=install prepare unpack
+DESCRIPTION=86Box roms for various systems
+EAPI=8
+HOMEPAGE=https://github.com/86Box/roms
+INHERIT=git-r3
+LICENSE=all-rights-reserved
+PDEPEND=app-emulation/86Box
+PROPERTIES=live
+RESTRICT=bindist mirror
+SLOT=0
+_eclasses_=git-r3	989af4eb6ad3debdfcccb7cdedf6fd39
+_md5_=c8757c91d367932d0fec66945cff8a96

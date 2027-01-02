@@ -1240,6 +1240,7 @@ app-text/groonga:suggest-learner - Build groonga-suggest-learner to learn sugges
 app-text/groonga:xxhash - Enable drilldown by hashed key using dev-libs/xxhash
 app-text/htmldoc:http - Use net-print/cups to support CGI mode, HTTP/HTTPS, and "data:" URI support.
 app-text/htmltidy:deprecated - Install tools and header files which are now considered deprecated
+app-text/hunspell:ncurses - Enable Ispell-like terminal interface using sys-libs/ncurses
 app-text/hyperestraier:mecab - Enable app-text/mecab support for Estraier
 app-text/kbibtex:webengine - Use dev-qt/qtwebengine for HTML previews
 app-text/lcdf-typetools:kpathsea - Enable integration with kpathsea search library (TeX related)
@@ -2220,6 +2221,7 @@ dev-libs/libsecp256k1:lowmem - Reduce runtime memory usage at the expense of per
 dev-libs/libsecp256k1:musig - Enable MuSig2 module
 dev-libs/libsecp256k1:recovery - Enable ECDSA pubkey recovery module
 dev-libs/libsecp256k1:schnorr - Enable Schnorr signature module
+dev-libs/libsecp256k1:silentpayments - Enable Silent Payments module
 dev-libs/libsecp256k1:test-full - Enable exhaustive tests
 dev-libs/libslz:tools - Install additional tools (zenc, zdec)
 dev-libs/libsodium:urandom - Use /dev/urandom instead of /dev/random

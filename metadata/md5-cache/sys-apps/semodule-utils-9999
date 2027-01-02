@@ -1,5 +1,5 @@
 BDEPEND=>=dev-vcs/git-1.8.2.1[curl]
-DEFINED_PHASES=compile install prepare unpack
+DEFINED_PHASES=compile install prepare test unpack
 DEPEND=>=sys-libs/libsepol-9999:=
 DESCRIPTION=SELinux policy module utilities
 EAPI=8
@@ -10,4 +10,4 @@ PROPERTIES=live
 RDEPEND=>=sys-libs/libsepol-9999:=
 SLOT=0
 _eclasses_=git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
-_md5_=eb6a537c4dcaeca63e264d8f5b20310b
+_md5_=7ae6f6577910e3d6f53d6dc013dc0f2f

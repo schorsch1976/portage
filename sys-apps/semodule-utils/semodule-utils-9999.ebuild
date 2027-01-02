@@ -1,4 +1,4 @@
-# Copyright 1999-2026 Gentoo Authors
+# Copyright 1999-2027 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI="8"
@@ -35,6 +35,13 @@ src_prepare() {
 
 src_compile() {
 	emake CC="$(tc-getCC)"
+}
+
+src_test() {
+	# https://github.com/SELinuxProject/selinux/issues/559
+	local -x SEMODULE_PACKAGE=semodule_package/semodule_package
+	local -x SEMODULE_UNPACKAGE=semodule_package/semodule_unpackage
+	emake test
 }
 
 src_install() {
